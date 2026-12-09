@@ -5,14 +5,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ahmeddouhm&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=ahmeddouhm&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=ahmeddouhm&mode=dark&v=2026-09-12" width="100%" alt="Languages on the map" />
 </picture>
 
 <a href="https://github.com/ahmeddouhm">GitHub</a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=ahmeddouhm&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=ahmeddouhm&mode=dark&v=2026-11-11" width="100%" alt="About Ahmed0_0Mamdouh: Open-source maintainer" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=ahmeddouhm&mode=dark&v=2026-09-12" width="100%" alt="About Ahmed0_0Mamdouh: Open-source maintainer" />
 </picture>
 
 ### Up close
